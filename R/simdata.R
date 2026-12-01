@@ -41,11 +41,9 @@ simdata<-function(n,m,kenel_sigma,oo,gamma){
 
   beta1f<-function(s) (1-s)^3
   beta2f<-function(s) exp(-s^2)
-  #beta3f<-function(s) sin(2*pi*s) + s^2
   beta3f<-function(s) sin(pi*s) + s^3
 
   delta1f<-function(s) (1-s)^2
-  #delta2f<-function(s) 2*s*(1-s) + cos(2*pi*s)
   delta2f<-function(s) exp(-5*s)
 
 
