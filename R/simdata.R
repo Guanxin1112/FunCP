@@ -73,7 +73,6 @@ simdata<-function(n,m,kenel_sigma,oo,gamma){
 
 
   Mean = c(0,0)
-  #Sigma = matrix(c(1,0.5,0.5^2,0.5,1,0.5,0.5^2,0.5,1),3,3)
   Sigma = matrix(c(1,0.5,0.5,1),2,2)
   X1 = mvrnorm(n, Mean, Sigma)
   X = cbind(rep(1,n), X1)
